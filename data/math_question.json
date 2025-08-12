@@ -1,0 +1,94 @@
+[
+  {
+    "question": "What is 25 x 4?",
+    "option1": "50",
+    "option2": "75",
+    "option3": "100",
+    "correct_option": 3
+  },
+  {
+    "question": "What is 3/4 of 100?",
+    "option1": "50",
+    "option2": "60",
+    "option3": "75",
+    "correct_option": 3
+  },
+  {
+    "question": "What is the product of 8 and 6?",
+    "option1": "46",
+    "option2": "48",
+    "option3": "52",
+    "correct_option": 2
+  },
+  {
+    "question": "solve 24 ÷ 8 + 2.",
+    "option1": "6",
+    "option2": "7",
+    "option3": "5",
+    "correct_option": 3
+  },
+  {
+    "question": "If the time is 12pm, how many hours is it until 6pm?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "6",
+    "correct_option": 3
+  },
+  {
+    "question": "A triangle has how many sides?",
+    "option1": "3",
+    "option2": "4",
+    "option3": "5",
+    "correct_option": 1
+  },
+  {
+    "question": "The sum of angles in a triangle is?",
+    "option1": "90°",
+    "option2": "180°",
+    "option3": "270°",
+    "correct_option": 2
+  },
+  {
+    "question": "A shape with four equal sides is called?",
+    "option1": "Rectangle",
+    "option2": "Trapezoid",
+    "option3": "Square",
+    "correct_option": 3
+  },
+  {
+    "question": "A circle's distance around is called?",
+    "option1": "Radius",
+    "option2": "Circumference",
+    "option3": "Diameter",
+    "correct_option": 2
+  },
+  {
+    "question": "What tool is used to measure angles?",
+    "option1": "Protractor",
+    "option2": "Ruler",
+    "option3": "Compass",
+    "correct_option": 1
+  },
+  {
+    "question": "Solve for x: 2x + 3 = 7",
+    "option1": "1",
+    "option2": "2",
+    "option3": "3",
+    "correct_option": 2
+  },
+  {
+    "question": "If y = 5, what is y²?",
+    "option1": "15",
+    "option2": "20",
+    "option3": "25",
+    "correct_option": 3
+  },
+  {
+    "question": "If 5x = 20, x = ?",
+    "option1": "4",
+    "option2": "5",
+    "option3": "3",
+    "correct_option": 1
+  }
+
+]
