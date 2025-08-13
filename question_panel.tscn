@@ -1,0 +1,221 @@
+[gd_scene load_steps=9 format=3 uid="uid://cfb21x1qe6d8d"]
+
+[ext_resource type="Texture2D" uid="uid://tlbippms0rvm" path="res://background/questionBackground.png" id="1_swp7l"]
+[ext_resource type="Script" path="res://question_panel.gd" id="1_ur5gn"]
+[ext_resource type="Script" path="res://question_manager.gd" id="2_qddpj"]
+[ext_resource type="FontFile" uid="uid://mxvix1u0gcpf" path="res://font/Retro Pixel.otf" id="2_smr5x"]
+[ext_resource type="Texture2D" uid="uid://dphv0hfhyx7p3" path="res://assets/buttons.tres" id="3_smr5x"]
+[ext_resource type="FontFile" uid="uid://crbpth2vucfem" path="res://font/Press_Start_2P/PressStart2P-Regular.ttf" id="6_flvsm"]
+[ext_resource type="Texture2D" uid="uid://bo2ukdfhyw0i6" path="res://background/answerBackground.png" id="7_conu7"]
+[ext_resource type="Texture2D" uid="uid://cplp8uqah6fmt" path="res://assets/timeHeart.tres" id="8_av64t"]
+
+[node name="questionPanel" type="Node2D"]
+script = ExtResource("1_ur5gn")
+
+[node name="gameManager" type="Node" parent="."]
+script = ExtResource("2_qddpj")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="background" type="TextureRect" parent="CanvasLayer"]
+offset_right = 1152.0
+offset_bottom = 646.0
+texture = ExtResource("1_swp7l")
+expand_mode = 1
+
+[node name="QuestionLabel" type="Label" parent="CanvasLayer"]
+offset_left = 163.0
+offset_top = 190.0
+offset_right = 993.0
+offset_bottom = 341.0
+theme_override_colors/font_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_shadow_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_outline_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_fonts/font = ExtResource("2_smr5x")
+theme_override_font_sizes/font_size = 60
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+uppercase = true
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 71.0
+offset_top = -2.0
+offset_right = 797.0
+offset_bottom = 157.0
+
+[node name="Choice1" type="Button" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.131
+anchor_top = 2.748
+anchor_right = 0.492
+anchor_bottom = 3.182
+offset_left = -37.106
+offset_top = -0.932037
+offset_right = -13.192
+offset_bottom = 14.062
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("3_smr5x")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Choice1"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.927
+anchor_bottom = 0.893
+offset_left = 19.0
+offset_top = 11.0
+offset_right = -0.122009
+offset_bottom = -0.0120087
+theme_override_colors/font_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_outline_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_fonts/font = ExtResource("6_flvsm")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+uppercase = true
+
+[node name="Choice2" type="Button" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.131
+anchor_top = 2.748
+anchor_right = 0.492
+anchor_bottom = 3.182
+offset_left = 267.894
+offset_top = 0.0679626
+offset_right = 291.808
+offset_bottom = 15.062
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("3_smr5x")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Choice2"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.07
+anchor_top = 0.119
+anchor_right = 0.93
+anchor_bottom = 0.881
+offset_left = -0.0200005
+offset_top = 0.00399971
+offset_right = 0.019989
+offset_bottom = -0.00400543
+theme_override_colors/font_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_outline_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_fonts/font = ExtResource("6_flvsm")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+uppercase = true
+
+[node name="Choice3" type="Button" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.131
+anchor_top = 2.748
+anchor_right = 0.492
+anchor_bottom = 3.182
+offset_left = 569.894
+offset_top = -0.932037
+offset_right = 593.808
+offset_bottom = 14.062
+grow_horizontal = 2
+grow_vertical = 2
+icon = ExtResource("3_smr5x")
+flat = true
+autowrap_mode = 3
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Choice3"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.077
+anchor_top = 0.131
+anchor_right = 0.937
+anchor_bottom = 0.893
+offset_left = -0.0220013
+offset_top = -0.00400066
+offset_right = 0.0179749
+offset_bottom = -0.0120087
+theme_override_colors/font_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_outline_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_fonts/font = ExtResource("6_flvsm")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+uppercase = true
+
+[node name="FeedbackLabel" type="Label" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="AnswerPanel" type="TextureRect" parent="CanvasLayer"]
+visible = false
+offset_right = 1154.0
+offset_bottom = 645.0
+texture = ExtResource("7_conu7")
+expand_mode = 1
+
+[node name="AnswerLabel" type="Label" parent="CanvasLayer/AnswerPanel"]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 303.0
+offset_right = 791.0
+offset_bottom = 424.0
+theme_override_colors/font_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_colors/font_outline_color = Color(0.164706, 0.176471, 0.454902, 1)
+theme_override_fonts/font = ExtResource("6_flvsm")
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+justification_flags = 171
+
+[node name="TimeLife" type="CanvasLayer" parent="."]
+
+[node name="life1" type="TextureRect" parent="TimeLife"]
+offset_left = 43.0
+offset_top = 29.0
+offset_right = 90.0
+offset_bottom = 76.0
+texture = ExtResource("8_av64t")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="life2" type="TextureRect" parent="TimeLife"]
+offset_left = 103.0
+offset_top = 28.0
+offset_right = 150.0
+offset_bottom = 75.0
+texture = ExtResource("8_av64t")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="life3" type="TextureRect" parent="TimeLife"]
+offset_left = 163.0
+offset_top = 27.0
+offset_right = 210.0
+offset_bottom = 74.0
+texture = ExtResource("8_av64t")
+expand_mode = 1
+stretch_mode = 5

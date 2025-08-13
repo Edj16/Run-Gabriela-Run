@@ -1,0 +1,142 @@
+[{
+	"question": "What is the basic unit of life?",
+	"option1": "Atom",
+	"option2": "Cell",
+	"option3": "Tissue",
+	"correct_option": 2
+  },
+  {
+	"question": "What is the largest mammal in the world?",
+	"option1": "Elephant",
+	"option2": "Blue Whale",
+	"option3": "Giraffe",
+	"correct_option": 2
+  },
+  {
+	"question": "Which blood type is the universal donor?",
+	"option1": "Type A",
+	"option2": "Type B",
+	"option3": "Type O",
+	"correct_option": 3
+  },
+  {
+	"question": "Which organ pumps blood through the body?",
+	"option1": "Brain",
+	"option2": "Heart",
+	"option3": "Lungs",
+	"correct_option": 2
+  },
+  {
+	"question": "Which organ is responsible for breathing?",
+	"option1": "Heart",
+	"option2": "Lungs",
+	"option3": "Stomach",
+	"correct_option": 2
+  },
+  {
+	"question": "What force pulls objects toward the Earth?",
+	"option1": "Magnetism",
+	"option2": "Gravity",
+	"option3": "Friction",
+	"correct_option": 2
+  },
+  {
+	"question": "Which simple machine is a seesaw?",
+	"option1": "Lever",
+	"option2": "Pulley",
+	"option3": "Screw",
+	"correct_option": 1
+  },
+  {
+	"question": "What is the unit of force?",
+	"option1": "Pascal",
+	"option2": "Joule",
+	"option3": "Newton",
+	"correct_option": 3
+  },
+  {
+	"question": "Which travels faster: sound or light?",
+	"option1": "Sound",
+	"option2": "Light",
+	"option3": "Depends on medium",
+	"correct_option": 2
+  },
+  {
+	"question": "What is the chemical symbol for water?",
+	"option1": "CO₂",
+	"option2": "O₂",
+	"option3": "H₂O",
+	"correct_option": 3
+  },
+  {
+	"question": "What is the closest planet to the Sun?",
+	"option1": "Venus",
+	"option2": "Earth",
+	"option3": "Mercury",
+	"correct_option": 3
+  },
+  {
+	"question": "Which layer of Earth do we live on?",
+	"option1": "Core",
+	"option2": "Mantle",
+	"option3": "Crust",
+	"correct_option": 3
+  },
+  {
+	"question": "What is the largest ocean on Earth?",
+	"option1": "Atlantic",
+	"option2": "Pacific",
+	"option3": "Indian",
+	"correct_option": 2
+  },
+  {
+	"question": "What type of rock is formed from cooled lava?",
+	"option1": "Sedimentary",
+	"option2": "Igneous",
+	"option3": "Metamorphic",
+	"correct_option": 2
+  },
+  {
+	"question": "Which gas do plants release during photosynthesis?",
+	"option1": "Carbon Dioxide",
+	"option2": "Oxygen",
+	"option3": "Nitrogen",
+	"correct_option": 2
+  },
+  {
+	"question": " What is the process of planting trees called?",
+	"option1": "Afforestation",
+	"option2": "Reforestation",
+	"option3": "Deforestation",
+	"correct_option": 2
+  },
+  {
+	"question": "Which type of pollution is caused by loud noises?",
+	"option1": "Water",
+	"option2": "Air",
+	"option3": "Noise",
+	"correct_option": 3
+  },
+  {
+	"question": "Which renewable energy source uses sunlight?",
+	"option1": "Solar",
+	"option2": "Geothermal",
+	"option3": "Wind",
+	"correct_option": 1
+  },
+  {
+	"question": "What is the 3rd “R” in “Reduce, Reuse, ____”?",
+	"option1": "Return",
+	"option2": "Recycle",
+	"option3": "Recover",
+	"correct_option": 2
+  },
+  {
+	"question": "What gas causes the greenhouse effect?",
+	"option1": "Carbon Dioxide",
+	"option2": "Oxygen",
+	"option3": "Nitrogen",
+	"correct_option": 1
+  },
+
+]

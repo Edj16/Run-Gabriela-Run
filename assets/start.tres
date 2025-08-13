@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://0t7xn20krqld"]
+
+[ext_resource type="Texture2D" uid="uid://dwu00oyl3qoco" path="res://background/DEVCON Game Jam Assets (5).png" id="1_o2p6x"]
+
+[resource]
+atlas = ExtResource("1_o2p6x")
+region = Rect2(82, 58, 231, 100)

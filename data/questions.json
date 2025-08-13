@@ -1,0 +1,23 @@
+[
+  {
+	"question": "What is the capital of France?",
+	"option1": "Paris",
+	"option2": "London",
+	"option3": "Rome",
+	"correct_option": 1
+  },
+  {
+	"question": "Which planet is known as the Red Planet?",
+	"option1": "Earth",
+	"option2": "Mars",
+	"option3": "Jupiter",
+	"correct_option": 2
+  },
+  {
+	"question": "What is 2 + 2?",
+	"option1": "3",
+	"option2": "4",
+	"option3": "5",
+	"correct_option": 2
+  }
+]

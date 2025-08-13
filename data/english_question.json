@@ -1,0 +1,45 @@
+[
+  {
+	"question": "Which word is an adjective?",
+	"option1": "Quickly",
+	"option2": "Beautiful",
+	"option3": "Run",
+	"correct_option": 2
+  },
+  {
+	"question": "Choose the correct pronoun: “___ is going to the park.”",
+	"option1": "They",
+	"option2": "He",
+	"option3": "Them",
+	"correct_option": 2
+  },
+  {
+	"question": "What is the synonym of “happy”?",
+	"option1": "Sad",
+	"option2": "Joy",
+	"option3": "Tired",
+	"correct_option": 2
+  },
+  {
+	"question": "What does “fragile” mean?",
+	"option1": "Strong",
+	"option2": "Heavy",
+	"option3": "Breakable",
+	"correct_option": 3
+  },
+  {
+	"question": "Choose the antonym of “hot”:",
+	"option1": "War",
+	"option2": "Cold",
+	"option3": "Boiling",
+	"correct_option": 2
+  },
+  {
+	"question": "Which word means “very big”?",
+	"option1": "Huge",
+	"option2": "Tiny",
+	"option3": "Little",
+	"correct_option": 3
+  }
+
+]
