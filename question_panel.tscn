@@ -1,13 +1,12 @@
-[gd_scene load_steps=9 format=3 uid="uid://cfb21x1qe6d8d"]
+[gd_scene load_steps=8 format=3 uid="uid://cfb21x1qe6d8d"]
 
 [ext_resource type="Texture2D" uid="uid://tlbippms0rvm" path="res://background/questionBackground.png" id="1_swp7l"]
-[ext_resource type="Script" path="res://question_panel.gd" id="1_ur5gn"]
-[ext_resource type="Script" path="res://question_manager.gd" id="2_qddpj"]
+[ext_resource type="Script" uid="uid://81bcxtw4j7x1" path="res://question_panel.gd" id="1_ur5gn"]
+[ext_resource type="Script" uid="uid://cdgeuh7c88byu" path="res://question_manager.gd" id="2_qddpj"]
 [ext_resource type="FontFile" uid="uid://mxvix1u0gcpf" path="res://font/Retro Pixel.otf" id="2_smr5x"]
 [ext_resource type="Texture2D" uid="uid://dphv0hfhyx7p3" path="res://assets/buttons.tres" id="3_smr5x"]
 [ext_resource type="FontFile" uid="uid://crbpth2vucfem" path="res://font/Press_Start_2P/PressStart2P-Regular.ttf" id="6_flvsm"]
 [ext_resource type="Texture2D" uid="uid://bo2ukdfhyw0i6" path="res://background/answerBackground.png" id="7_conu7"]
-[ext_resource type="Texture2D" uid="uid://cplp8uqah6fmt" path="res://assets/timeHeart.tres" id="8_av64t"]
 
 [node name="questionPanel" type="Node2D"]
 script = ExtResource("1_ur5gn")
@@ -191,31 +190,12 @@ vertical_alignment = 1
 autowrap_mode = 3
 justification_flags = 171
 
-[node name="TimeLife" type="CanvasLayer" parent="."]
+[node name="ColorOverlay" type="ColorRect" parent="CanvasLayer"]
+z_index = 5
+offset_right = 1155.0
+offset_bottom = 661.0
 
-[node name="life1" type="TextureRect" parent="TimeLife"]
-offset_left = 43.0
-offset_top = 29.0
-offset_right = 90.0
-offset_bottom = 76.0
-texture = ExtResource("8_av64t")
-expand_mode = 1
-stretch_mode = 5
-
-[node name="life2" type="TextureRect" parent="TimeLife"]
-offset_left = 103.0
-offset_top = 28.0
-offset_right = 150.0
-offset_bottom = 75.0
-texture = ExtResource("8_av64t")
-expand_mode = 1
-stretch_mode = 5
-
-[node name="life3" type="TextureRect" parent="TimeLife"]
-offset_left = 163.0
-offset_top = 27.0
-offset_right = 210.0
-offset_bottom = 74.0
-texture = ExtResource("8_av64t")
-expand_mode = 1
-stretch_mode = 5
+[node name="EndImage" type="TextureRect" parent="CanvasLayer"]
+z_index = 4
+offset_right = 1161.0
+offset_bottom = 661.0

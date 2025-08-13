@@ -1,4 +1,4 @@
-[gd_scene load_steps=135 format=3 uid="uid://bap8w3agfil6p"]
+[gd_scene load_steps=137 format=3 uid="uid://bap8w3agfil6p"]
 
 [ext_resource type="Texture2D" uid="uid://bwk5yycgfhrqa" path="res://background/DEVCON Game Jam Assets (1).png" id="1_8n8t3"]
 [ext_resource type="Script" uid="uid://ciajq0xwfjsdd" path="res://story_scene.gd" id="1_mmiqm"]
@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://dfqmol3ov4tdw" path="res://character_body_2d.gd" id="3_n3x6s"]
 [ext_resource type="Texture2D" uid="uid://cjj8n5bf5nkxt" path="res://assets/DEVCON Game Jam Assets (11).png" id="6_tw2aj"]
 [ext_resource type="Script" uid="uid://dyg661tpxf6q4" path="res://circle_transition.gd" id="7_dv2j7"]
+[ext_resource type="Texture2D" uid="uid://cplp8uqah6fmt" path="res://assets/timeHeart.tres" id="8_kv5ln"]
+[ext_resource type="Texture2D" uid="uid://cgdb72n7omrf7" path="res://assets/moveNext.png" id="9_u6q0e"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d5y5s"]
 atlas = ExtResource("2_dk3vo")
@@ -914,7 +916,6 @@ script = ExtResource("3_n3x6s")
 
 [node name="Gabriela" type="AnimatedSprite2D" parent="CharacterBody2D"]
 z_index = 1
-position = Vector2(-1.00002, -9.15527e-05)
 scale = Vector2(0.188034, 0.187539)
 sprite_frames = SubResource("SpriteFrames_mmiqm")
 animation = &"gabriela"
@@ -952,6 +953,47 @@ script = ExtResource("7_dv2j7")
 [node name="FlashRect" type="ColorRect" parent="CircleTransition"]
 visible = false
 z_index = 2
+layout_mode = 0
 offset_left = 1.0
 offset_right = 1152.0
 offset_bottom = 640.0
+
+[node name="TimeLife" type="CanvasLayer" parent="."]
+
+[node name="life1" type="TextureRect" parent="TimeLife"]
+offset_left = 43.0
+offset_top = 29.0
+offset_right = 90.0
+offset_bottom = 76.0
+texture = ExtResource("8_kv5ln")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="life2" type="TextureRect" parent="TimeLife"]
+offset_left = 103.0
+offset_top = 28.0
+offset_right = 150.0
+offset_bottom = 75.0
+texture = ExtResource("8_kv5ln")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="life3" type="TextureRect" parent="TimeLife"]
+offset_left = 163.0
+offset_top = 27.0
+offset_right = 210.0
+offset_bottom = 74.0
+texture = ExtResource("8_kv5ln")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="NextSceneIcon" type="TextureRect" parent="."]
+texture_filter = 5
+offset_left = 1033.0
+offset_top = 5.0
+offset_right = 1122.0
+offset_bottom = 86.0
+texture = ExtResource("9_u6q0e")

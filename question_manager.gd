@@ -34,7 +34,7 @@ func load_questions(selected_subject: String = "") -> void:
 func pick_new_question():
 	if answered_indices.size() >= questions.size():
 		current_question = {}
-		return null
+		return null  # all questions answered
 	
 	var available_indices = []
 	for i in range(questions.size()):
@@ -49,6 +49,7 @@ func pick_new_question():
 	answered_indices.append(random_index)
 	current_question = questions[random_index]
 	return current_question
+
 
 func get_current_question():
 	return current_question
